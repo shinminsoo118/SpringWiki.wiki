@@ -133,4 +133,5 @@ jointPoint.proceed();  -> 바로 이 부분에서 호출이 되어진다.
 ```java
 Object[] signatureArgs = joinPoint.getArgs(); //요청 메소드 파라미터 타입 추출
 for(Object o : signatureArgs) // 루프 돌려 미리 파라미터값을 세팅하거나 검증할 수 있다.
+((MethodSignature) joinPoint.getSignature()).getMethod().getAnnotation("요청메소드의 어노테이션있는지.".class);
 ```
