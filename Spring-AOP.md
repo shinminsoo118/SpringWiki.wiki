@@ -129,3 +129,8 @@ public class YboardAOP extends YboardLogger {
 즉, 위에 내용은 public 메소드이면서 리턴값이 ResultJSON이고, 경로는 com.yk.yboard.control안에 클래스명이 Controller로 끝나는 클래스의 모든 메소드에 around형의 aop를 적용하다는 뜻이다. 따라서 selectYboard는 바로 이 coverAround안에서 실행되는 셈이다. <br />
 jointPoint.proceed();  -> 바로 이 부분에서 호출이 되어진다.
 이렇게 처리하면 모든 메소드에서 try~catch구문의 소스가 사라지고, 로깅 혹은 세션등이 한 군데서 관리되어지므로 소스는 간결해지고, 관리는 수월해지게 된다.
+
+```java
+Object[] signatureArgs = joinPoint.getArgs(); //요청 메소드 파라미터 타입 추출
+for(Object o : signatureArgs) // 루프 돌려 미리 파라미터값을 세팅하거나 검증할 수 있다.
+```
