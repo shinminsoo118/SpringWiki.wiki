@@ -20,7 +20,7 @@ public class HelloApp {
     }    
 }
 
-public class MessageBanEn {
+public class MessageBeanEn {
     public void sayHello(String name){
         System.out.printlb("Hello," + name + "!");
     }
@@ -67,7 +67,7 @@ public class MessageBeanKr implements MessageBean {
 
 public class MessageBeanEn implements MessageBean {
     public void sayHello(String name){
-        System.out.println("Hello." + name + "씨");
+        System.out.println("Hello." + name + "!");
     }
 }
 
@@ -80,4 +80,9 @@ public class HelloApp {
     }
 }
 
+```
+C코드 역시 소스코드의 변경이 약간은 일어나게 된다.
+
+```xml
+    <bean id="messageBean" class="sample.MessageBeanKr">
 ```
