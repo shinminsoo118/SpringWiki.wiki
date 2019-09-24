@@ -12,6 +12,7 @@
 #### Example Code
 
 #### A
+
 ```java
 public class HelloApp {
     public static void main(String[] args){
@@ -29,6 +30,7 @@ public class MessageBeanEn {
 A 코드는 소프트웨어 기능 변경은 곧 코드의 변화와 연결된다. 기능이 추가될 때마다 매번 코드를 변경하고, 다시 컴파일하는 것은 비용이 많이 들게 되므로, 가급적이면 코드의 변화가 적어지도록 프로그램을 작성하는게 유지보수 측면에서 유용할 것이다.
 
 #### B
+
 ```java
 public class HelloApp {
     public static void main(String[] args){
@@ -65,6 +67,7 @@ public class MessageBeanKr implements MessageBean {
     }
 }
 
+
 public class MessageBeanEn implements MessageBean {
     public void sayHello(String name){
         System.out.println("Hello." + name + "!");
@@ -82,7 +85,30 @@ public class HelloApp {
 
 ```
 C코드 역시 소스코드의 변경이 약간은 일어나게 된다.
+아래와 같이 설정 파일이 추가되었다. 이 파일은 외부에서 MessageBean에 주입할 객체에 대한 설정 정보가 담겨있다.
+```xml
+xml 파일
+<bean id="messageBean" class="sample.MessageBeanKr">
+```
+
+```java
+
+#### D
+
+public class HelloApp {
+    public static void main (String[] args) {
+        BeanFactory factory = new XmlBeanFactory(new FileSystemResource("resources/beans.xml")); // 데코레이션 패턴
+    
+        //bean이 사용하는 클래스 이름(MessageBeanEn 혹은 MessageBeanKr을 코드에 직접 기술하지 않는다. 즉 의존성이 없다.)
+        MessageBean bean = factory.getBean("messageBean", MessageBean.class);
+    }
+}
+
+```
+만약 출력되는 코드를 영문으로 변경하고 싶다면 bean.xml에서 messageBean id에 class MessageBeanEn 아래와 같이 변경하면 된다.
 
 ```xml
-    <bean id="messageBean" class="sample.MessageBeanKr">
+xml 파일
+<bean id="messageBean" class="sample.MessageBeanKr">  
+<bean id="messageBean" class="sample.MessageBeanEn">
 ```
