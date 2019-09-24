@@ -49,3 +49,35 @@ B코드 변경점이 메인의 MessageBeanEn을 MessageBeanKr로 바꿔줘야 �
 - setter메소드를 이용한 의존성 주입
 - 초기화 인터페이스를 이용한 의존성 주입
 
+#### C
+
+```java
+public interface MessageBean {
+    public void sayHello(String name);
+}
+
+
+....
+
+public class MessageBeanKr implements MessageBean {
+    public void sayHello(String name){
+        System.out.println("안녕하세요." + name + "씨");
+    }
+}
+
+public class MessageBeanEn implements MessageBean {
+    public void sayHello(String name){
+        System.out.println("Hello." + name + "씨");
+    }
+}
+
+.... 구현
+
+public class HelloApp {
+    public static void main(String[] args) {
+        MessageBean bean = new MessageBeanKr(); // MessageBeanKr을 MessageBeanEn으로 바꾸면 영문이 출력된다. 
+        bean.sayHello("Spring");
+    }
+}
+
+```
