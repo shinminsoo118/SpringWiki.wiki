@@ -91,9 +91,9 @@ xml 파일
 <bean id="messageBean" class="sample.MessageBeanKr">
 ```
 
-```java
-
 #### D
+
+```java
 
 public class HelloApp {
     public static void main (String[] args) {
