@@ -11,6 +11,7 @@
 
 #### Example Code
 
+#### A
 ```java
 public class HelloApp {
     public static void main(String[] args){
@@ -18,4 +19,11 @@ public class HelloApp {
         bean.sayHello("Spring");
     }    
 }
+
+public class MessageBanEn {
+    public void sayHello(String name){
+        System.out.printlb("Hello," + name + "!");
+    }
+}
 ```
+A 코드는 소프트웨어 기능 변경은 곧 코드의 변화와 연결된다. 기능이 추가될 때마다 매번 코드를 변경하고, 다시 컴파일하는 것은 비용이 많이 들게 되므로, 가급적이면 코드의 변화가 적어지도록 프로그램을 작성하는게 유지보수 측면에서 유용할 것이다.
