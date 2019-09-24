@@ -15,7 +15,7 @@
 ```java
 public class HelloApp {
     public static void main(String[] args){
-        MessageBean bean = new MessageBeanEn();
+        MessageBeanEn bean = new MessageBeanEn();
         bean.sayHello("Spring");
     }    
 }
@@ -27,3 +27,25 @@ public class MessageBanEn {
 }
 ```
 A 코드는 소프트웨어 기능 변경은 곧 코드의 변화와 연결된다. 기능이 추가될 때마다 매번 코드를 변경하고, 다시 컴파일하는 것은 비용이 많이 들게 되므로, 가급적이면 코드의 변화가 적어지도록 프로그램을 작성하는게 유지보수 측면에서 유용할 것이다.
+
+#### B
+```java
+public class HelloApp {
+    public static void main(String[] args){
+        MessageBeanKr bean = new MessageBeanKr();
+        bean.sayHello("Spring");
+    }    
+}
+
+public class MessageBeanKr {
+    public void sayHello(String name){
+        System.out.printlb("안녕," + name + "!");
+    }
+}
+```
+B코드 변경점이 메인의 MessageBeanEn을 MessageBeanKr로 바꿔줘야 한다.이런 경우에 HelloApp이 MessageBeanKr/En에 의존성을 가지고 있다고 한다. HelloApp의 기능을 바꾸고자 할때 MessageBean도 함께 바꿔줘야 하기 때문이다. <br />
+이러한 의존성을 해결해주기 위해서는 객체의 인스턴스를 외부에서 생성받을 필요가 있다. 마틴 파울러가 저술한 Inversion of Control Containers and the Dependency Injetion pattern에서는 의존성 주입이 3가지로 분류한다.<br />
+- 생성자를 이용한 의존성 주입
+- setter메소드를 이용한 의존성 주입
+- 초기화 인터페이스를 이용한 의존성 주입
+
