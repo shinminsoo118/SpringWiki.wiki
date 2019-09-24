@@ -1,4 +1,4 @@
-## IOC (Inversion of Control) 와 DI
+## IOC (Inversion of Control) 와 DI (Dependency Injection)
 
 #### IOC (제어의 역전)
 
