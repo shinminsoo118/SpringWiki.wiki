@@ -9,4 +9,13 @@
 #### DI (의존성 주입)
 객체간의 의존성을 자신이 아닌 외부에서 주입하는 개념이다. 스프링에서 이런 개념을 사용하는데에는 이유가 있을 것이다.<br />
 
- 
+#### Example Code
+
+```java
+public class HelloApp {
+    public static void main(String[] args){
+        MessageBean bean = new MessageBeanEn();
+        bean.sayHello("Spring");
+    }    
+}
+```
