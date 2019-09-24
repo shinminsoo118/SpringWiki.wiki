@@ -101,6 +101,7 @@ public class HelloApp {
     
         //bean이 사용하는 클래스 이름(MessageBeanEn 혹은 MessageBeanKr을 코드에 직접 기술하지 않는다. 즉 의존성이 없다.)
         MessageBean bean = factory.getBean("messageBean", MessageBean.class);
+        bean.sayHello("Spring");
     }
 }
 
