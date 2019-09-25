@@ -31,6 +31,8 @@ Repository는 DAO에 대응되는 개념이라고 생각하시면 됩니다. 이
 
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile2.uf.tistory.com%2Fimage%2F99DEEA475AB60D242C7E70) <br />
 
+#### 1. 이 코드는 모든 요청이 왔을때 DispactherServlet의 init() 메서드가 실행되도록 해라.
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile25.uf.tistory.com%2Fimage%2F997113485AB60D6D2EED17) <br />
-#### 1. 이 코드는 모든 요청이 왔을때 DispactherServlet의 init() 메서드가 실행되도록 해라. 라는 의미.
+
+#### 2. 이 코드는 어떤 요청이 오면 DispatcherServlet은 spring-servlet.xml 파일을 읽어서 base-package 범위내에서 스캐닝 한다.
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile7.uf.tistory.com%2Fimage%2F99D0D9425AB610430CBB07) <br />
