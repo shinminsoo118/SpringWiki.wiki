@@ -15,4 +15,9 @@
 부모 객체는 ContextLoader이며 이 객체에서 Root Application Context를 생성하는데, 이 컨테이너에는 웹과 관련이 없는 객체들을 저장합니다. 
 예를 들면 DAO 객체들은 웹과 직접적인 관련이 없는 객체입니다. <br />
 #### 3. Root Application Context 컨테이너에 객체들을 생성하기 위해서, 1단계 작성한 전역 파라미터 이름인 contextConfigLocation의 값으로 설정된 /WEB-INF/applicationContext.xml을 읽어 들입니다.
-![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile10.uf.tistory.com%2Fimage%2F9933B0455AEE9D7F1BB6C9)
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile10.uf.tistory.com%2Fimage%2F9933B0455AEE9D7F1BB6C9) <br />
+
+ContextLoader 클래스에는 CONFIG_LOCATION_PARAM라는 상수가 정의되어 있는데, 기본 값으로 문자열 contextConfigLocation이 할당되어 있습니다. 그래서 1단계에서 전역 파라미터 이름을 contextConfigLocation으로 작성한 것입니다. 그리고 contextConfigLocation는 사실, 설정 파일 경로 (WEB-INF/applicationContext.xml)를 의미.<br />
+WEB-INF/applicationContext.xml은 어떤 객체들을 미리 생성해 놓을지를 정의한 설정 파일이라고 했었습니다. 즉 Context Loader Listner를 통해 applicationContext.xml를 읽어들이고, Root Application Context 컨테이너에 웹과 관련이 없는 객체들이 생성됩니다. <br />
+#### 4. applicationContext.xml은 3 layer 구성된 component를 정의하고 있습니다. <br />
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile25.uf.tistory.com%2Fimage%2F9993433C5AB60B330700A0) <br />
