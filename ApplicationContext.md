@@ -21,4 +21,4 @@ ContextLoader 클래스에는 CONFIG_LOCATION_PARAM라는 상수가 정의되어
 WEB-INF/applicationContext.xml은 어떤 객체들을 미리 생성해 놓을지를 정의한 설정 파일이라고 했었습니다. 즉 Context Loader Listner를 통해 applicationContext.xml를 읽어들이고, Root Application Context 컨테이너에 웹과 관련이 없는 객체들이 생성됩니다. <br />
 #### 4. applicationContext.xml은 3 layer 구성된 component를 정의하고 있습니다. <br />
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile25.uf.tistory.com%2Fimage%2F9993433C5AB60B330700A0) <br />
-이 코드는 .xml 파일에 설정을 하는 대신에 어노테이션으로 설정을 하겠다는 의미이며, 어노테이션을 스캔 할 범위인 base-package를 정의하고 있습니다.즉 base-package 범위 내에서 @Repository, @Service, @Component 어노테이션을 스캔하겠다는 의미입니다. < br />
+이 코드는 .xml 파일에 설정을 하는 대신에 어노테이션으로 설정을 하겠다는 의미이며, 어노테이션을 스캔 할 범위인 base-package를 정의하고 있습니다.즉 base-package 범위 내에서 @Repository, @Service, @Component 어노테이션을 스캔하겠다는 의미입니다. <br />
