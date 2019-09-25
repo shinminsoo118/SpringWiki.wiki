@@ -29,4 +29,8 @@ Repository는 DAO에 대응되는 개념이라고 생각하시면 됩니다. 이
 
 ### 요청이 왔을때 실행동작
 
-![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile2.uf.tistory.com%2Fimage%2F99DEEA475AB60D242C7E70) 
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile2.uf.tistory.com%2Fimage%2F99DEEA475AB60D242C7E70) <br />
+
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile25.uf.tistory.com%2Fimage%2F997113485AB60D6D2EED17) <br />
+#### 1. 이 코드는 모든 요청이 왔을때 DispactherServlet의 init() 메서드가 실행되도록 해라. 라는 의미.
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile7.uf.tistory.com%2Fimage%2F99D0D9425AB610430CBB07) <br />
