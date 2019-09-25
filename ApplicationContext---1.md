@@ -42,5 +42,5 @@ Repository는 DAO에 대응되는 개념이라고 생각하시면 됩니다. 이
 #### 4) 그러면 톰켓을 실행 했을때 생성했던 컨테이너 (Root Application Context)에 있는 DAO 객체를 불러올 수 있습니다. 아래 그림과 같이 @Autowired 어노테이션을 통해 미리 생성된 객체인 DAO를 사용할 수 있으며, 여기서 의존성 주입(DI)가 일어납니다.
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile27.uf.tistory.com%2Fimage%2F998CF1485AB611E12EDF56) <br />
 
-#### 5) 스캐닝 작업을 계속하여 @RequestMapping 어노테이션에 대하여 Handler Mapping을 수행합니다. 즉 어떤 URL이 올때 어떤 메서드를 실행하겠다는 매핑 테이블을 만드는 것입니다.
+#### 5) 스캐닝 작업을 계속하여 @RequestMapping 어노테이션에 대하여 Handler Mapping을 수행합니다. 즉 어떤 URL이 올때 어떤 메서드를 실행하겠다는 매핑 테이블을 만드는 것입니다. DispatcherServlet의 init() 메서드는 이와 같이 어떤 URL이 왔을때 어떤 메서드를 실행할 것인지에 대한 Mapping을 만들어 놓습니다.
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile25.uf.tistory.com%2Fimage%2F99E788435AB6131D0756D0) <br />
