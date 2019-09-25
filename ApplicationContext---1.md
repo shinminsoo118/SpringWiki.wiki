@@ -44,3 +44,11 @@ Repository는 DAO에 대응되는 개념이라고 생각하시면 됩니다. 이
 
 #### 5) 스캐닝 작업을 계속하여 @RequestMapping 어노테이션에 대하여 Handler Mapping을 수행합니다. 즉 어떤 URL이 올때 어떤 메서드를 실행하겠다는 매핑 테이블을 만드는 것입니다. DispatcherServlet의 init() 메서드는 이와 같이 어떤 URL이 왔을때 어떤 메서드를 실행할 것인지에 대한 Mapping을 만들어 놓습니다.
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile25.uf.tistory.com%2Fimage%2F99E788435AB6131D0756D0) <br />
+
+### Thread safe
+Thread safe란 스레드 안전은 멀티스레드 프로그래밍에서 일반적으로 어떤 함수나 변수 혹은 객체가 여러 스레드로부터 동시에 접근이 이루어져도 프로그램의 실행에 문제가 없음을 뜻한다. 보다 엄밀하게는 하나의 함수가 한 스레드로부터 호출되어 실행 중일때, 다른 스레드가 그 함수를 호출하여 동시에 함께 실행되더라도 각 스레드에서의 함수의 수행 결과가 올바로 나오는 것으로 정의한다. <br /><br />
+
+Root Application Context, Application Context안에 들어있는 객체는 Thread safe입니다. 예를들어 VO가 Root Application Context에 있을 경우, 다른 여러 요청이 같은 VO에 접근하면 이전 요청과 간섭이 발생하여 올바른 데이터를 얻지 못할 것입니다.<br />
+즉 각 컨테이너의 객체는 싱글톤이며, Thread safe해야 합니다.
+
+
