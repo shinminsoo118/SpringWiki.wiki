@@ -22,3 +22,11 @@ WEB-INF/applicationContext.xml은 어떤 객체들을 미리 생성해 놓을지
 #### 4. applicationContext.xml은 3 layer 구성된 component를 정의하고 있습니다. <br />
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile25.uf.tistory.com%2Fimage%2F9993433C5AB60B330700A0) <br />
 이 코드는 .xml 파일에 설정을 하는 대신에 어노테이션으로 설정을 하겠다는 의미이며, 어노테이션을 스캔 할 범위인 base-package를 정의하고 있습니다.즉 base-package 범위 내에서 @Repository, @Service, @Component 어노테이션을 스캔하겠다는 의미입니다. <br />
+예를 들어 GuestbookDAO를 컨테이너에 추가하고 싶다면 base-package안에 GuestbookDAO 클래스를 생성한 후 3-layer 계층에 맞는 어노테이션을 추가하면 됩니다. <br />
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile21.uf.tistory.com%2Fimage%2F99109B405AB60BB81AA0F9) <br />
+Repository는 DAO에 대응되는 개념이라고 생각하시면 됩니다. 이렇게 @Repository를 등록하면 Root Application Context, 즉 bean Factory에 해당 객체가 싱글톤 형태로 저장이 됩니다. <br />
+여기까지가 톰켓 start 버튼을 눌렀을 때의 수행되는 과정입니다. <br />
+
+### 요청이 왔을때 실행동작
+
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile2.uf.tistory.com%2Fimage%2F99DEEA475AB60D242C7E70) 
