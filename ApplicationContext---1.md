@@ -37,3 +37,7 @@ Repository는 DAO에 대응되는 개념이라고 생각하시면 됩니다. 이
 
 #### 2. 이 코드는 어떤 요청이 오면 DispatcherServlet은 spring-servlet.xml 파일을 읽어서 base-package 범위내에서 스캐닝 한다.
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile7.uf.tistory.com%2Fimage%2F99D0D9425AB610430CBB07) <br />
+#### 3. back-package에 속한 클래스의 선언부에 @Controller 어노테이션을 추가하면 스캐닝이 이루어지고, Web Application Context 컨테이너에 해당 객체를 저장할 것이다. 
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile10.uf.tistory.com%2Fimage%2F995B884C5AB61027024932) <br />
+#### 4. 그러면 톰켓을 실행 했을때 생성했던 컨테이너 (Root Application Context)에 있는 DAO 객체를 불러올 수 있습니다. 아래 그림과 같이 @Autowired 어노테이션을 통해 미리 생성된 객체인 DAO를 사용할 수 있으며, 여기서 의존성 주입(DI)가 일어납니다.
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile27.uf.tistory.com%2Fimage%2F998CF1485AB611E12EDF56) <br />
