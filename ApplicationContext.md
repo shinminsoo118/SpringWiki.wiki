@@ -27,6 +27,7 @@ WEB-INF/applicationContext.xml은 어떤 객체들을 미리 생성해 놓을지
 Repository는 DAO에 대응되는 개념이라고 생각하시면 됩니다. 이렇게 @Repository를 등록하면 Root Application Context, 즉 bean Factory에 해당 객체가 싱글톤 형태로 저장이 됩니다. <br />
 여기까지가 톰켓 start 버튼을 눌렀을 때의 수행되는 과정입니다. <br />
 
+<br /><br /><br /><br /><br />
 ### 요청이 왔을때 실행동작
 
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile2.uf.tistory.com%2Fimage%2F99DEEA475AB60D242C7E70) <br />
